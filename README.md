@@ -77,7 +77,7 @@ The application will request the necessary permissions when needed.
 
 ## Contributing
 
-Contributions, suggestions and bug reports are welcome.
+Contributions, suggestions and bug reports are welcome. :)
 
 Feel free to open an issue or submit a pull request.
 
