@@ -1,5 +1,6 @@
 package com.example.callblocker.ui.theme.components
 
+import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Switch
@@ -11,9 +12,9 @@ import androidx.compose.ui.res.stringResource
 import com.example.callblocker.R
 
 @Composable
-fun BlockingSwitchRow(isEnabled: Boolean, onToggle: (Boolean) -> Unit, modifier: Modifier = Modifier) {
+fun LabeledSwitchRow(@StringRes label: Int, checked: Boolean, onCheckedChange: (Boolean) -> Unit, modifier: Modifier = Modifier) {
     Row(modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        Text(stringResource(R.string.blocking_active), Modifier.weight(1f))
-        Switch(checked = isEnabled, onCheckedChange = onToggle)
+        Text(stringResource(label), Modifier.weight(1f))
+        Switch(checked = checked, onCheckedChange = onCheckedChange)
     }
 }

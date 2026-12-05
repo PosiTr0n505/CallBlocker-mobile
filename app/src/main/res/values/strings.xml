@@ -6,4 +6,9 @@
     <string name="prefix_example">Prefix (e.g. 04 24)</string>
     <string name="add">Add</string>
     <string name="remove">Remove</string>
+    <string name="private_number">Private number</string>
+    <string name="blocking_calls">Blocking Calls</string>
+    <string name="call_blocked">Call blocked</string>
+    <string name="blocked">Blocked</string>
+    <string name="blocking_private_numbers">Block private numbers</string>
 </resources>

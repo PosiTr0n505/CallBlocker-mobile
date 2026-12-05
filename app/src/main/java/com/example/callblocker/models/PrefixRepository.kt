@@ -8,10 +8,6 @@ class PrefixRepository(context: Context) {
 
     private val prefixes: MutableSet<String> = (prefs.getStringSet(KEY_PREFIXES, DEFAULT_PREFIXES) ?: DEFAULT_PREFIXES).toMutableSet()
 
-    var isEnabled: Boolean
-        get() = prefs.getBoolean(KEY_ENABLED, true)
-        set(value) = prefs.edit().putBoolean(KEY_ENABLED, value).apply()
-
     fun all(): Set<String> = prefixes.toSet()
 
     fun add(input: String): Boolean {

@@ -5,4 +5,5 @@ data class MainUiState(
     val prefixes: List<String>,
     val input: String = "",
     val isInputError: Boolean = false,
+    val blockPrivateNumbers: Boolean = false,
 )

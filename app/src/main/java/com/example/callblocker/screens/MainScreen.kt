@@ -12,7 +12,7 @@ import androidx.compose.ui.res.stringResource
 import com.example.callblocker.R
 import com.example.callblocker.ui.theme.MainUiState
 import com.example.callblocker.ui.theme.Spacing
-import com.example.callblocker.ui.theme.components.BlockingSwitchRow
+import com.example.callblocker.ui.theme.components.LabeledSwitchRow
 import com.example.callblocker.ui.theme.components.PermissionBanner
 import com.example.callblocker.ui.theme.components.PrefixInputRow
 import com.example.callblocker.ui.theme.components.PrefixList
@@ -23,6 +23,7 @@ fun MainScreen(
     hasScreeningRole: Boolean,
     onRequestRole: () -> Unit,
     onToggle: (Boolean) -> Unit,
+    onTogglePrivate: (Boolean) -> Unit,
     onInputChange: (String) -> Unit,
     onAdd: () -> Unit,
     onRemove: (String) -> Unit,
@@ -35,7 +36,8 @@ fun MainScreen(
 
         if (!hasScreeningRole) PermissionBanner(onGrant = onRequestRole)
 
-        BlockingSwitchRow(isEnabled = state.isEnabled, onToggle = onToggle)
+        LabeledSwitchRow(R.string.blocking_active, state.isEnabled, onToggle)
+        LabeledSwitchRow(R.string.blocking_private_numbers, state.isEnabled, onTogglePrivate)
 
         PrefixInputRow(
             value = state.input,

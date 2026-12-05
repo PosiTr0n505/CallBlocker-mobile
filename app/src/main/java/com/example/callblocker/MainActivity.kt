@@ -47,6 +47,7 @@ class MainActivity : ComponentActivity() {
                     hasScreeningRole = hasScreeningRole,
                     onRequestRole = ::requestRole,
                     onToggle = viewModel::onToggle,
+                    onTogglePrivate = viewModel::onTogglePrivate,
                     onInputChange = viewModel::onInputChange,
                     onAdd = viewModel::onAdd,
                     onRemove = viewModel::onRemove,

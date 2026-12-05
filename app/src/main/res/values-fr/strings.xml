@@ -7,4 +7,9 @@
     <string name="prefix_example">Préfixe (ex. : 04 24)</string>
     <string name="add">Ajouter</string>
     <string name="remove">Supprimer</string>
+    <string name="private_number">Numéro privé</string>
+    <string name="blocking_calls">Blocage d\'appels</string>
+    <string name="call_blocked">Appel bloqué</string>
+    <string name="blocked">Bloqué</string>
+    <string name="blocking_private_numbers">Bloquer les numéros privés</string>
 </resources>
