@@ -37,7 +37,7 @@ fun MainScreen(
         if (!hasScreeningRole) PermissionBanner(onGrant = onRequestRole)
 
         LabeledSwitchRow(R.string.blocking_active, state.isEnabled, onToggle)
-        LabeledSwitchRow(R.string.blocking_private_numbers, state.isEnabled, onTogglePrivate)
+        LabeledSwitchRow(R.string.blocking_private_numbers, state.blockPrivateNumbers, onTogglePrivate)
 
         PrefixInputRow(
             value = state.input,
