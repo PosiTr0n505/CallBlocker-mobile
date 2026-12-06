@@ -1,4 +1,16 @@
 name: Build and verify
+
+on:
+  push:
+    branches:
+      - '**'
+  pull_request:
+    branches:
+      - '**'
+
+jobs:
+  build:
+    name: Build and verify
     runs-on: ubuntu-latest
 
     steps:
@@ -9,7 +21,7 @@ name: Build and verify
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 17
+          java-version: '17'
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
