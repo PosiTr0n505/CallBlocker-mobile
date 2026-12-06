@@ -81,6 +81,28 @@ Contributions, suggestions and bug reports are welcome. :)
 
 Feel free to open an issue or submit a pull request.
 
+### Development Setup
+
+#### Git Hooks
+
+This project uses Git hooks to run automated checks
+before pushing changes.
+
+After cloning the repository, run:
+
+    git config core.hooksPath .githooks
+
+Requirements:
+- Git
+- Python 3
+- JDK 17
+- Android SDK
+
+The pre-push hook automatically runs:
+- Android Lint
+- Debug APK build
+- Android version validation when pushing to main
+
 ## License
 
 (something something something here)

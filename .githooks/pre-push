@@ -1,0 +1,26 @@
+#!/bin/sh
+
+set -eu
+
+echo "Running pre-push checks..."
+
+# Check version only when pushing to main
+while read -r local_ref local_sha remote_ref remote_sha
+do
+    if [ "$remote_ref" = "refs/heads/main" ]; then
+        echo "Checking Android version..."
+
+        python scripts/check-version.py "$remote_sha" "$local_sha"
+
+        echo "Version check passed."
+    fi
+done
+
+# Run lint and build before every push
+echo "Running Android Lint..."
+./gradlew lintDebug
+
+echo "Building Debug APK..."
+./gradlew assembleDebug
+
+echo "All pre-push checks passed."
